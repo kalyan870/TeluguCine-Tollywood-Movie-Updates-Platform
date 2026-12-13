@@ -1,5 +1,7 @@
 # TeluguCine — Tollywood Movie Updates
 
+[![GitHub repository](https://img.shields.io/badge/GitHub-kalyan870%2FTeluguCine-Tollywood-Movie-Updates-Platform-181717?style=flat-square&logo=github)](https://github.com/kalyan870/TeluguCine-Tollywood-Movie-Updates-Platform) [![Primary language](https://img.shields.io/badge/Primary%20language-HTML-2563eb?style=flat-square)](https://github.com/kalyan870/TeluguCine-Tollywood-Movie-Updates-Platform) [![Hosted preview](https://img.shields.io/badge/Hosted%20preview-Open-2ea44f?style=flat-square)](https://kalyan870.github.io/TeluguCine-Tollywood-Movie-Updates-Platform/)
+
 <p align="center"><strong>A responsive movie-discovery concept for browsing Telugu films, updates, ratings, and categorized content.</strong></p>
 
 ## Intended features
