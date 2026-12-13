@@ -4,6 +4,12 @@
 
 <p align="center"><strong>A responsive movie-discovery concept for browsing Telugu films, updates, ratings, and categorized content.</strong></p>
 
+## Static concept preview capture
+
+The hosted page is a static concept with illustrative sample content; it is not connected to a live cinema-news service.
+
+![TeluguCine concept preview with a sample discovery workflow](docs/screenshots/telugucine-concept-sample.webp)
+
 ## Intended features
 
 - Browse movie listings and updates
