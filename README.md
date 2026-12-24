@@ -4,6 +4,12 @@
 
 <p align="center"><strong>A responsive movie-discovery concept for browsing Telugu films, updates, ratings, and categorized content.</strong></p>
 
+## Live preview
+
+![Live screenshot of TeluguCine — Tollywood Movie Updates](docs/screenshots/live-preview.png)
+
+[Open the live app →](https://kalyan870.github.io/TeluguCine-Tollywood-Movie-Updates-Platform/)
+
 ## Static concept preview capture
 
 The hosted page is a static concept with illustrative sample content; it is not connected to a live cinema-news service.
